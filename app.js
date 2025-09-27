@@ -2,6 +2,7 @@ import apiRouter from "./routes.js";
 import express from "express";
 import dotenv from "dotenv";
 import connecteDb from "./config/dbconnect.js";
+import sequelize  from "./config/dbSQL.js"
 import cors from "cors";
 import logger from "morgan";
 dotenv.config();
